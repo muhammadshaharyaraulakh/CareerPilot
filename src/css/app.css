@@ -1,0 +1,41 @@
+@import '@fontsource/inter/300.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+
+    
+    html, body {
+        scrollbar-width: none; 
+        -ms-overflow-style: none; 
+    }
+    ::-webkit-scrollbar {
+        display: none; 
+        width: 0;
+        height: 0;
+    }
+
+    
+    ::selection {
+        background-color: transparent !important;
+        color: #0A65CC !important;
+    }
+    ::-moz-selection {
+        background-color: transparent !important;
+        color: #0A65CC !important;
+    }
+    
+    a {
+        text-decoration: none !important;
+    }
+}
+
