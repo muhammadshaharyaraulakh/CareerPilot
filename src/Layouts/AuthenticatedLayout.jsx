@@ -54,7 +54,7 @@ export default function AuthenticatedLayout({ header, children }) {
 
                                                 <svg
                                                     className="-me-0.5 ms-2 h-4 w-4"
-                                                    xmlns="http:
+                                                    xmlns="http://www.w3.org/2000/svg"
                                                     viewBox="0 0 20 20"
                                                     fill="currentColor"
                                                 >

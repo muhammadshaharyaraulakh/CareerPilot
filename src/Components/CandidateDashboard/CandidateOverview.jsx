@@ -11,7 +11,7 @@ import {
 
 export default function CandidateOverview({
     userName = "Esther Howard",
-    userAvatar = "https:
+    userAvatar = "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
     onNavigateToSettings,
     onNavigateToAppliedJobs,
     onViewJobDetails,
@@ -149,7 +149,7 @@ export default function CandidateOverview({
                             className="w-full h-full object-cover"
                             onError={(e) => {
                                 e.target.src =
-                                    "https:
+                                    "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80";
                             }}
                         />
                     </div>

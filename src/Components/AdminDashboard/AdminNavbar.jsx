@@ -23,7 +23,7 @@ export default function AdminNavbar({ adminUser = "System Administrator" }) {
                             height="40"
                             viewBox="0 0 143 40"
                             fill="none"
-                            xmlns="http:
+                            xmlns="http://www.w3.org/2000/svg"
                             className="h-8 sm:h-9 w-auto"
                         >
                             <g clipPath="url(#clip0_admin_logo)">

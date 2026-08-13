@@ -13,14 +13,14 @@ export const MOCK_JOBS = [
     {
         id: 1,
         title: "Technical Support Specialist",
-        type: "PART-TIME",
+        type: "PART TIME",
         typeColor: "bg-[#EAF6ED] text-[#0BA02C]",
-        salary: "$20,000 - $25,000",
+        salary: "$20,000 to $25,000",
         salaryPeriod: "USD / Yearly",
         company: "Google Inc.",
         companyId: 101,
         location: "Dhaka, Bangladesh",
-        logo: "https:
+        logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         category: "Code & Programming",
         experience: "2-3 Years",
         education: "Bachelor Degree",
@@ -43,14 +43,14 @@ export const MOCK_JOBS = [
     {
         id: 2,
         title: "Senior UX Designer",
-        type: "FULL-TIME",
+        type: "FULL TIME",
         typeColor: "bg-[#E8F1FF] text-[#0A65CC]",
-        salary: "$75,000 - $110,000",
+        salary: "$75,000 to $110,000",
         salaryPeriod: "USD / Yearly",
         company: "Apple Inc.",
         companyId: 102,
         location: "California, USA",
-        logo: "https:
+        logo: "https://api.dicebear.com/7.x/identicon/svg?seed=apple",
         category: "Graphics & Design",
         experience: "5+ Years",
         education: "Master Degree",
@@ -75,12 +75,12 @@ export const MOCK_JOBS = [
         title: "Marketing Officer",
         type: "INTERNSHIP",
         typeColor: "bg-[#FFF6E6] text-[#E05151]",
-        salary: "$15,000 - $20,000",
+        salary: "$15,000 to $20,000",
         salaryPeriod: "USD / Yearly",
         company: "Microsoft",
         companyId: 103,
         location: "Redmond, Washington",
-        logo: "https:
+        logo: "https://api.dicebear.com/7.x/identicon/svg?seed=microsoft",
         category: "Digital Marketing",
         experience: "Fresh Graduate",
         education: "Bachelor Degree",
@@ -101,14 +101,14 @@ export const MOCK_JOBS = [
     {
         id: 4,
         title: "Junior Graphic Designer",
-        type: "FULL-TIME",
+        type: "FULL TIME",
         typeColor: "bg-[#E8F1FF] text-[#0A65CC]",
-        salary: "$35,000 - $48,000",
+        salary: "$35,000 to $48,000",
         salaryPeriod: "USD / Yearly",
         company: "Figma Inc.",
         companyId: 104,
         location: "Remote / London",
-        logo: "https:
+        logo: "https://api.dicebear.com/7.x/identicon/svg?seed=figma",
         category: "Graphics & Design",
         experience: "1-2 Years",
         education: "Bachelor Degree",
@@ -128,14 +128,14 @@ export const MOCK_JOBS = [
     {
         id: 5,
         title: "Lead Frontend Engineer (React & Tailwind)",
-        type: "FULL-TIME",
+        type: "FULL TIME",
         typeColor: "bg-[#E8F1FF] text-[#0A65CC]",
-        salary: "$120,000 - $150,000",
+        salary: "$120,000 to $150,000",
         salaryPeriod: "USD / Yearly",
         company: "Netflix",
         companyId: 105,
         location: "Los Gatos, CA / Remote",
-        logo: "https:
+        logo: "https://api.dicebear.com/7.x/identicon/svg?seed=netflix",
         category: "Code & Programming",
         experience: "6+ Years",
         education: "Bachelor Degree",
@@ -161,10 +161,10 @@ export const MOCK_COMPANIES = [
         industry: "Information Technology",
         employees: "10,000+",
         location: "Mountain View, CA",
-        logo: "https:
+        logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         openJobsCount: 14,
         established: "1998",
-        website: "https:
+        website: "https://google.com",
         email: "careers@google.com",
         phone: "+1 (650) 253-0000",
         about: "Google's mission is to organize the world's information and make it universally accessible and useful. Through products and platforms like Search, Maps, Gmail, Android, Google Play, Chrome and YouTube, Google plays a meaningful role in the daily lives of billions of people."
@@ -175,10 +175,10 @@ export const MOCK_COMPANIES = [
         industry: "Consumer Electronics & Software",
         employees: "10,000+",
         location: "Cupertino, CA",
-        logo: "https:
+        logo: "https://api.dicebear.com/7.x/identicon/svg?seed=apple",
         openJobsCount: 8,
         established: "1976",
-        website: "https:
+        website: "https://apple.com",
         email: "jobs@apple.com",
         phone: "+1 (408) 996-1010",
         about: "Apple leads the world in innovation with iPhone, iPad, Mac, Apple Watch and Apple TV. Apple’s software platforms provide seamless experiences across devices and empower people with breakthrough services including the App Store, Apple Music, Apple Pay and iCloud."
@@ -189,10 +189,10 @@ export const MOCK_COMPANIES = [
         industry: "Cloud & Software Solutions",
         employees: "10,000+",
         location: "Redmond, WA",
-        logo: "https:
+        logo: "https://api.dicebear.com/7.x/identicon/svg?seed=microsoft",
         openJobsCount: 19,
         established: "1975",
-        website: "https:
+        website: "https://microsoft.com",
         email: "recruiting@microsoft.com",
         phone: "+1 (425) 882-8080",
         about: "Microsoft enables digital transformation for the era of an intelligent cloud and an intelligent edge. Its mission is to empower every person and every organization on the planet to achieve more."
@@ -207,9 +207,9 @@ export const MOCK_BLOGS = [
         date: "12 Aug, 2026",
         author: "Sarah Jenkins",
         authorRole: "Technical Recruiter",
-        authorAvatar: "https:
+        authorAvatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
         readTime: "6 min read",
-        image: "https:
+        image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&auto=format&fit=crop&q=80",
         excerpt: "Preparing for a tech interview in 2026 requires more than just knowing syntax. Discover how to highlight problem-solving skills, system design, and collaborative communication.",
         content: `
             <p>Landing a job as a senior developer or frontend specialist in today's competitive landscape demands a strategic mix of technical depth and polished communication. Here are 10 actionable insights from top tech recruiters:</p>
@@ -226,9 +226,9 @@ export const MOCK_BLOGS = [
         date: "08 Aug, 2026",
         author: "Alex Rivers",
         authorRole: "AI Lead Architect",
-        authorAvatar: "https:
+        authorAvatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
         readTime: "4 min read",
-        image: "https:
+        image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&auto=format&fit=crop&q=80",
         excerpt: "Explore how automated resume parsing, skill matching algorithms, and interactive candidate profile wizards are revolutionizing recruitment for global companies.",
         content: `
             <p>Artificial intelligence is redefining how candidates find opportunities and how companies source top talent. With automated skills verification and real-time candidate matching, hiring velocity has accelerated by over 40%.</p>
@@ -241,7 +241,7 @@ export const MOCK_USER = {
     name: "Alex Morgan",
     email: "alex.morgan@example.com",
     role: "candidate",
-    avatar: "https:
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
     phone: "+1 (555) 234-5678",
     headline: "Senior Frontend Engineer & UI/UX Specialist",
     biography: "Passionate software engineer with 6+ years of experience building modern, accessible, and ultra-responsive web applications using React, Tailwind CSS, and TypeScript.",
@@ -258,15 +258,4 @@ export const MOCK_ADMIN_STATS = {
     totalEmployers: 1240,
     totalActiveJobs: 8930,
     pendingApprovals: 18,
-    monthlyRevenue: "$42,850",
-    revenueGrowth: "+14.2%"
-};
-
-export const MOCK_EMPLOYER_STATS = {
-    postedJobsCount: 6,
-    activeJobsCount: 4,
-    totalApplications: 142,
-    savedCandidatesCount: 19,
-    currentPlan: "Pro Enterprise Plan",
-    planExpiresDate: "Dec 31, 2026"
 };

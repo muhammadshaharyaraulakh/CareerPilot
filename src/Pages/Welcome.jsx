@@ -51,7 +51,7 @@ const slideLeftVariants = {
     }
 };
 
-export default function Welcome({ auth, laravelVersion, phpVersion, categories, featuredCompanies, featuredJobs }) {
+export default function Welcome({ auth, categories, featuredCompanies, featuredJobs }) {
     return (
         <>
             <Head title="CareerPilot | Find A Job That Suits Your Interest & Skills" />

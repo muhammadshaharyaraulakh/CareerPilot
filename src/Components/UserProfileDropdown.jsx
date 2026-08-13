@@ -11,7 +11,7 @@ export default function UserProfileDropdown({ auth, defaultName, defaultAvatar }
     const userRole = currentUser?.role || "Candidate";
     const userEmail = currentUser?.email || "alex.morgan@example.com";
 
-    const defaultImage = "https:
+    const defaultImage = "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80";
 
     const [isDropdownOpen, setIsDropdownOpen] = useState(false);
     const dropdownRef = useRef(null);

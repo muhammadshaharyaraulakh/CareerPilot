@@ -92,7 +92,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 2,
@@ -102,7 +102,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 3,
@@ -112,7 +112,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 4,
@@ -122,7 +122,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 5,
@@ -132,7 +132,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 6,
@@ -142,7 +142,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 7,
@@ -152,7 +152,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 8,
@@ -162,7 +162,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 9,
@@ -172,7 +172,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 10,
@@ -182,7 +182,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 11,
@@ -192,7 +192,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 12,
@@ -202,7 +202,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 13,
@@ -212,7 +212,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 14,
@@ -222,7 +222,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
         {
             id: 15,
@@ -232,7 +232,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https:
+            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
         },
     ];
 
@@ -391,7 +391,7 @@ export default function FindJob({ auth }) {
                                                     className="w-5 h-5 object-contain"
                                                     onError={(e) => {
                                                         e.target.src =
-                                                            "https:
+                                                            "https://api.dicebear.com/7.x/identicon/svg?seed=google";
                                                     }}
                                                 />
                                             </div>

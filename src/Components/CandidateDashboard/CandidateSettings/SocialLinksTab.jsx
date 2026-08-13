@@ -310,7 +310,7 @@ export default function SocialLinksTab() {
                                                             setFormErrors(newErrs);
                                                         }
                                                     }}
-                                                    placeholder={`https:
+                                                    placeholder="https://linkedin.com/in/username"
                                                     className={`w-full h-11 px-4 text-sm bg-white border ${
                                                         urlError ? "border-[#E05151]" : "border-[#E4E5E8]"
                                                     } rounded-none focus:ring-1 focus:ring-[#0A65CC] focus:border-[#0A65CC] transition-colors placeholder:text-[#9199A8]`}

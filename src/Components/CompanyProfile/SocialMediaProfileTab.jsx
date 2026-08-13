@@ -52,7 +52,7 @@ export default function SocialMediaProfileTab({ formData, updateFormData, onNext
             if (item.url && item.url.trim()) {
                 filledCount++;
                 if (!urlPattern.test(item.url.trim())) {
-                    newErrors[`link_${idx}`] = `Please enter a valid URL for ${item.platform} (e.g. https:
+                    newErrors[`link_${idx}`] = `Please enter a valid URL for ${item.platform} (e.g. https://facebook.com/yourprofile)`;
                 }
             }
         });

@@ -40,7 +40,7 @@ export default function FoundingInfoTab({ formData, updateFormData, onNext, onPr
         } else {
             const urlPattern = /^(https?:\/\/)?([\w.-]+)+[\w\-_~:/?#[\]@!$&'()*+,;=.]+$/i;
             if (!urlPattern.test(formData.website.trim())) {
-                newErrors.website = "Please enter a valid website URL (e.g. https:
+                newErrors.website = "Please enter a valid website URL (e.g. https://example.com)";
             }
         }
 
@@ -261,7 +261,7 @@ export default function FoundingInfoTab({ formData, updateFormData, onNext, onPr
                             name="website"
                             value={formData.website || ""}
                             onChange={handleChange}
-                            placeholder="Website URL (e.g. https:
+                            placeholder="Website URL (e.g. https://example.com)"
                             className={`w-full h-12 pl-10 pr-4 bg-white border rounded-md text-xs sm:text-sm text-[#18191C] placeholder-[#9199A3] focus:outline-none transition-all ${
                                 errors.website
                                     ? "border-[#E05151] focus:border-[#E05151] focus:ring-1 focus:ring-[#E05151]"

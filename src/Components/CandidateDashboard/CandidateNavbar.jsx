@@ -6,7 +6,7 @@ import UserProfileDropdown from "@/Components/UserProfileDropdown";
 
 export default function CandidateNavbar({
     userName = "Esther Howard",
-    userAvatar: initialUserAvatar = "https:
+    userAvatar: initialUserAvatar = "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
     onMobileSidebarToggle,
 }) {
     const [selectedCountry, setSelectedCountry] = useState("Pakistan");

@@ -406,40 +406,41 @@ export default function PersonalTab() {
                                 const file = e.target.files?.[0];
                                 if (file) handleImageUpload("profile_picture", file);
                             }}
-                            accept="image}
-                            {profilePicPreview ? (
-                                <div className="flex items-center gap-2">
-                                    <button
-                                        type="button"
-                                        onClick={() => profilePicInputRef.current?.click()}
-                                        disabled={isUploadingImage.profile_picture}
-                                        className="flex-1 h-9 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer shadow-xs transition-colors"
-                                    >
-                                        <UploadCloud className="w-3.5 h-3.5" />
-                                        <span>Change</span>
-                                    </button>
-                                    <button
-                                        type="button"
-                                        onClick={() => handleImageDelete("profile_picture")}
-                                        disabled={isUploadingImage.profile_picture}
-                                        className="flex-1 h-9 bg-[#FFF0F0] hover:bg-[#FFE0E0] text-[#E05151] border border-[#E05151]/20 text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
-                                    >
-                                        <Trash2 className="w-3.5 h-3.5" />
-                                        <span>Remove</span>
-                                    </button>
-                                </div>
-                            ) : (
+                            accept="image/*"
+                            className="hidden"
+                        />
+                        {profilePicPreview ? (
+                            <div className="flex items-center gap-2">
                                 <button
                                     type="button"
                                     onClick={() => profilePicInputRef.current?.click()}
                                     disabled={isUploadingImage.profile_picture}
-                                    className="w-full h-10 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-2 cursor-pointer shadow-xs transition-colors"
+                                    className="flex-1 h-9 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer shadow-xs transition-colors"
                                 >
-                                    <UploadCloud className="w-4 h-4" />
-                                    <span>Upload Profile Picture</span>
+                                    <UploadCloud className="w-3.5 h-3.5" />
+                                    <span>Change</span>
                                 </button>
-                            )}
-                        </div>
+                                <button
+                                    type="button"
+                                    onClick={() => handleImageDelete("profile_picture")}
+                                    disabled={isUploadingImage.profile_picture}
+                                    className="flex-1 h-9 bg-[#FFF0F0] hover:bg-[#FFE0E0] text-[#E05151] border border-[#E05151]/20 text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
+                                >
+                                    <Trash2 className="w-3.5 h-3.5" />
+                                    <span>Remove</span>
+                                </button>
+                            </div>
+                        ) : (
+                            <button
+                                type="button"
+                                onClick={() => profilePicInputRef.current?.click()}
+                                disabled={isUploadingImage.profile_picture}
+                                className="w-full h-10 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-2 cursor-pointer shadow-xs transition-colors"
+                            >
+                                <UploadCloud className="w-4 h-4" />
+                                <span>Upload Profile Picture</span>
+                            </button>
+                        )}
                     </div>
 
                     {}
@@ -451,40 +452,41 @@ export default function PersonalTab() {
                                 const file = e.target.files?.[0];
                                 if (file) handleImageUpload("banner_picture", file);
                             }}
-                            accept="image}
-                            {bannerPicPreview ? (
-                                <div className="flex items-center gap-2">
-                                    <button
-                                        type="button"
-                                        onClick={() => bannerPicInputRef.current?.click()}
-                                        disabled={isUploadingImage.banner_picture}
-                                        className="flex-1 h-9 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer shadow-xs transition-colors"
-                                    >
-                                        <UploadCloud className="w-3.5 h-3.5" />
-                                        <span>Change Banner</span>
-                                    </button>
-                                    <button
-                                        type="button"
-                                        onClick={() => handleImageDelete("banner_picture")}
-                                        disabled={isUploadingImage.banner_picture}
-                                        className="flex-1 h-9 bg-[#FFF0F0] hover:bg-[#FFE0E0] text-[#E05151] border border-[#E05151]/20 text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
-                                    >
-                                        <Trash2 className="w-3.5 h-3.5" />
-                                        <span>Remove Banner</span>
-                                    </button>
-                                </div>
-                            ) : (
+                            accept="image/*"
+                            className="hidden"
+                        />
+                        {bannerPicPreview ? (
+                            <div className="flex items-center gap-2">
                                 <button
                                     type="button"
                                     onClick={() => bannerPicInputRef.current?.click()}
                                     disabled={isUploadingImage.banner_picture}
-                                    className="w-full h-10 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-2 cursor-pointer shadow-xs transition-colors"
+                                    className="flex-1 h-9 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer shadow-xs transition-colors"
                                 >
-                                    <UploadCloud className="w-4 h-4" />
-                                    <span>Upload Banner Picture</span>
+                                    <UploadCloud className="w-3.5 h-3.5" />
+                                    <span>Change Banner</span>
                                 </button>
-                            )}
-                        </div>
+                                <button
+                                    type="button"
+                                    onClick={() => handleImageDelete("banner_picture")}
+                                    disabled={isUploadingImage.banner_picture}
+                                    className="flex-1 h-9 bg-[#FFF0F0] hover:bg-[#FFE0E0] text-[#E05151] border border-[#E05151]/20 text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
+                                >
+                                    <Trash2 className="w-3.5 h-3.5" />
+                                    <span>Remove Banner</span>
+                                </button>
+                            </div>
+                        ) : (
+                            <button
+                                type="button"
+                                onClick={() => bannerPicInputRef.current?.click()}
+                                disabled={isUploadingImage.banner_picture}
+                                className="w-full h-10 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-2 cursor-pointer shadow-xs transition-colors"
+                            >
+                                <UploadCloud className="w-4 h-4" />
+                                <span>Upload Banner Picture</span>
+                            </button>
+                        )}
                     </div>
                 </div>
 
@@ -715,40 +717,41 @@ export default function PersonalTab() {
                                 const file = e.target.files?.[0];
                                 if (file) handleImageUpload("cnic", file);
                             }}
-                            accept="image}
-                            {cnicPreview ? (
-                                <div className="flex items-center gap-2">
-                                    <button
-                                        type="button"
-                                        onClick={() => cnicInputRef.current?.click()}
-                                        disabled={isUploadingImage.cnic}
-                                        className="flex-1 h-9 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer shadow-xs transition-colors"
-                                    >
-                                        <UploadCloud className="w-3.5 h-3.5" />
-                                        <span>Change CNIC</span>
-                                    </button>
-                                    <button
-                                        type="button"
-                                        onClick={() => handleImageDelete("cnic")}
-                                        disabled={isUploadingImage.cnic}
-                                        className="flex-1 h-9 bg-[#FFF0F0] hover:bg-[#FFE0E0] text-[#E05151] border border-[#E05151]/20 text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
-                                    >
-                                        <Trash2 className="w-3.5 h-3.5" />
-                                        <span>Remove CNIC</span>
-                                    </button>
-                                </div>
-                            ) : (
+                            accept="image/*"
+                            className="hidden"
+                        />
+                        {cnicPreview ? (
+                            <div className="flex items-center gap-2">
                                 <button
                                     type="button"
                                     onClick={() => cnicInputRef.current?.click()}
                                     disabled={isUploadingImage.cnic}
-                                    className="w-full h-10 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-2 cursor-pointer shadow-xs transition-colors"
+                                    className="flex-1 h-9 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer shadow-xs transition-colors"
                                 >
-                                    <UploadCloud className="w-4 h-4" />
-                                    <span>Upload CNIC Image</span>
+                                    <UploadCloud className="w-3.5 h-3.5" />
+                                    <span>Change CNIC</span>
                                 </button>
-                            )}
-                        </div>
+                                <button
+                                    type="button"
+                                    onClick={() => handleImageDelete("cnic")}
+                                    disabled={isUploadingImage.cnic}
+                                    className="flex-1 h-9 bg-[#FFF0F0] hover:bg-[#FFE0E0] text-[#E05151] border border-[#E05151]/20 text-xs font-bold rounded-none flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
+                                >
+                                    <Trash2 className="w-3.5 h-3.5" />
+                                    <span>Remove CNIC</span>
+                                </button>
+                            </div>
+                        ) : (
+                            <button
+                                type="button"
+                                onClick={() => cnicInputRef.current?.click()}
+                                disabled={isUploadingImage.cnic}
+                                className="w-full h-10 bg-[#0A65CC] hover:bg-[#0851A8] text-white text-xs font-bold rounded-none flex items-center justify-center gap-2 cursor-pointer shadow-xs transition-colors"
+                            >
+                                <UploadCloud className="w-4 h-4" />
+                                <span>Upload CNIC Image</span>
+                            </button>
+                        )}
                     </div>
                 </div>
 

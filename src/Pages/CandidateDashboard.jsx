@@ -16,12 +16,11 @@ export default function CandidateDashboard({ auth }) {
     const candidateName = auth?.user?.name || "Esther Howard";
     const candidateAvatar =
         auth?.user?.avatar ||
-        "https:
+        "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80";
 
     const [activeItem, setActiveItem] = useState("Overview");
     const [isMobileOpen, setIsMobileOpen] = useState(false);
 
-    
     const [selectedJob, setSelectedJob] = useState(null);
     const [isJobModalOpen, setIsJobModalOpen] = useState(false);
 

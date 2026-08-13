@@ -166,7 +166,7 @@ export default function Testimonials() {
                                                 className="w-11 h-11 rounded-full object-cover border border-gray-100 flex-shrink-0"
                                                 onError={(e) => {
                                                     e.target.onerror = null;
-                                                    e.target.src = `https:
+                                                    e.target.src = `https://ui-avatars.com/api/?name=${encodeURIComponent(item.name)}`;
                                                 }}
                                             />
                                             <div className="flex flex-col justify-center min-w-0">
@@ -179,13 +179,13 @@ export default function Testimonials() {
                                             </div>
                                         </div>
 
-                                        {}
+                                        {/* Quote SVG Icon */}
                                         <svg
                                             width="32"
                                             height="24"
                                             viewBox="0 0 32 24"
                                             fill="none"
-                                            xmlns="http:
+                                            xmlns="http://www.w3.org/2000/svg"
                                             className="flex-shrink-0 text-[#DCEBFA] ml-2"
                                         >
                                             <path

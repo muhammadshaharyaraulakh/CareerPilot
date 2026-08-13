@@ -800,7 +800,7 @@ export default function EmployerSettingsView() {
                             onChange={(e) =>
                                 setFoundingInfo({ ...foundingInfo, companyWebsite: e.target.value })
                             }
-                            placeholder="https:
+                            placeholder="https://example.com"
                             className="w-full h-11 px-4 bg-white border border-[#E4E5E8] rounded-none text-xs sm:text-sm text-[#18191C] focus:outline-none focus:border-[#0A65CC]"
                         />
                     </div>
@@ -851,7 +851,7 @@ export default function EmployerSettingsView() {
                                 type="url"
                                 value={socialInfo.facebook}
                                 onChange={(e) => setSocialInfo({ ...socialInfo, facebook: e.target.value })}
-                                placeholder="https:
+                                placeholder="https://facebook.com/your-page"
                                 className="w-full h-11 px-4 bg-white border border-[#E4E5E8] rounded-none text-xs sm:text-sm text-[#18191C] focus:outline-none focus:border-[#0A65CC]"
                             />
                         </div>
@@ -864,7 +864,7 @@ export default function EmployerSettingsView() {
                                 type="url"
                                 value={socialInfo.twitter}
                                 onChange={(e) => setSocialInfo({ ...socialInfo, twitter: e.target.value })}
-                                placeholder="https:
+                                placeholder="https://twitter.com/your-handle"
                                 className="w-full h-11 px-4 bg-white border border-[#E4E5E8] rounded-none text-xs sm:text-sm text-[#18191C] focus:outline-none focus:border-[#0A65CC]"
                             />
                         </div>
@@ -877,7 +877,7 @@ export default function EmployerSettingsView() {
                                 type="url"
                                 value={socialInfo.linkedin}
                                 onChange={(e) => setSocialInfo({ ...socialInfo, linkedin: e.target.value })}
-                                placeholder="https:
+                                placeholder="https://linkedin.com/company/your-company"
                                 className="w-full h-11 px-4 bg-white border border-[#E4E5E8] rounded-none text-xs sm:text-sm text-[#18191C] focus:outline-none focus:border-[#0A65CC]"
                             />
                         </div>
@@ -890,7 +890,7 @@ export default function EmployerSettingsView() {
                                 type="url"
                                 value={socialInfo.instagram}
                                 onChange={(e) => setSocialInfo({ ...socialInfo, instagram: e.target.value })}
-                                placeholder="https:
+                                placeholder="https://instagram.com/your-handle"
                                 className="w-full h-11 px-4 bg-white border border-[#E4E5E8] rounded-none text-xs sm:text-sm text-[#18191C] focus:outline-none focus:border-[#0A65CC]"
                             />
                         </div>
@@ -903,7 +903,7 @@ export default function EmployerSettingsView() {
                                 type="url"
                                 value={socialInfo.youtube}
                                 onChange={(e) => setSocialInfo({ ...socialInfo, youtube: e.target.value })}
-                                placeholder="https:
+                                placeholder="https://youtube.com/c/your-channel"
                                 className="w-full h-11 px-4 bg-white border border-[#E4E5E8] rounded-none text-xs sm:text-sm text-[#18191C] focus:outline-none focus:border-[#0A65CC]"
                             />
                         </div>
