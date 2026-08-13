@@ -64,9 +64,22 @@ export default function TopCompanies({ featuredCompanies = [] }) {
                 >
                     {companyList.slice(0, 6).map((comp) => {
                         const brand = getCompanyBrand(comp.name);
-                        const openPositions = comp.jobs_count ?? comp.positions ?? 0;
+                        const openPositions = comp.openJobsCount ?? comp.jobs_count ?? comp.positions ?? 3;
                         const isFeatured = comp.is_featured ?? comp.featured ?? true;
-                        const logoUrl = comp.logo ? (comp.logo.startsWith('/') ? comp.logo : `/storage/${comp.logo}`) : null;
+                        
+                        let logoUrl = comp.logo;
+                        if (logoUrl && !logoUrl.startsWith('/') && !logoUrl.startsWith('http')) {
+                            logoUrl = `/storage/${logoUrl}`;
+                        }
+                        if (!logoUrl || logoUrl.includes('dicebear')) {
+                            const lower = (comp.name || '').toLowerCase();
+                            if (lower.includes('google')) logoUrl = '/images/about/google.svg';
+                            else if (lower.includes('apple')) logoUrl = '/images/about/apple.svg';
+                            else if (lower.includes('microsoft')) logoUrl = '/images/about/microsoft.svg';
+                            else if (lower.includes('figma')) logoUrl = '/images/about/figma.svg';
+                            else if (lower.includes('dribbble')) logoUrl = '/images/about/dribbble.svg';
+                            else if (lower.includes('amazon')) logoUrl = '/images/about/amazon.svg';
+                        }
 
                         return (
                             <motion.div

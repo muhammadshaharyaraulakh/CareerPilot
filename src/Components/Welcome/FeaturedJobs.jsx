@@ -84,15 +84,24 @@ export default function FeaturedJobs({ featuredJobs = [] }) {
                 >
                     {latest12Jobs.map((job, idx) => {
                         const isBookmarked = bookmarkedJobs[job.id];
-                        const companyName = job.company?.name || 'Company';
-                        const companyLogo = job.company?.logo;
+                        const companyName = typeof job.company === 'string' ? job.company : (job.company?.name || 'Company');
                         const location = job.location || job.company?.location || 'Dhaka, Bangladesh';
                         const brand = getCompanyBrand(companyName);
-
-                        
                         const isWarmHighlighted = idx === 0 || idx === 1 || idx === 8;
 
-                        const logoUrl = companyLogo ? (companyLogo.startsWith('/') ? companyLogo : `/storage/${companyLogo}`) : null;
+                        let logoUrl = typeof job.company === 'object' ? job.company?.logo : job.logo;
+                        if (logoUrl && !logoUrl.startsWith('/') && !logoUrl.startsWith('http')) {
+                            logoUrl = `/storage/${logoUrl}`;
+                        }
+                        if (!logoUrl || logoUrl.includes('dicebear')) {
+                            const lower = companyName.toLowerCase();
+                            if (lower.includes('google')) logoUrl = '/images/about/google.svg';
+                            else if (lower.includes('apple')) logoUrl = '/images/about/apple.svg';
+                            else if (lower.includes('microsoft')) logoUrl = '/images/about/microsoft.svg';
+                            else if (lower.includes('figma')) logoUrl = '/images/about/figma.svg';
+                            else if (lower.includes('dribbble')) logoUrl = '/images/about/dribbble.svg';
+                            else if (lower.includes('amazon')) logoUrl = '/images/about/amazon.svg';
+                        }
 
                         return (
                             <motion.div

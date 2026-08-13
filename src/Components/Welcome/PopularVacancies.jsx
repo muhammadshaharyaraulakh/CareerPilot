@@ -40,8 +40,10 @@ export default function PopularVacancies({ categories = [] }) {
     const listToDisplay = categories && categories.length > 0
         ? categories.map((cat) => ({
             id: cat.id,
-            title: cat.title,
-            positions: `${(cat.jobs_count ?? 0).toLocaleString()} Open Positions`,
+            title: cat.name || cat.title || 'Category',
+            positions: cat.openJobs 
+                ? (typeof cat.openJobs === 'string' && cat.openJobs.includes('Positions') ? cat.openJobs : `${cat.openJobs} Open Positions`) 
+                : `${(cat.jobs_count ?? 0).toLocaleString()} Open Positions`,
           }))
         : defaultVacancies;
 
