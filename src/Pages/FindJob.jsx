@@ -92,7 +92,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 2,
@@ -102,7 +102,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 3,
@@ -112,7 +112,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 4,
@@ -122,7 +122,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 5,
@@ -132,7 +132,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 6,
@@ -142,7 +142,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 7,
@@ -152,7 +152,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 8,
@@ -162,7 +162,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 9,
@@ -172,7 +172,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 10,
@@ -182,7 +182,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 11,
@@ -192,7 +192,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 12,
@@ -202,7 +202,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 13,
@@ -212,7 +212,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 14,
@@ -222,7 +222,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
         {
             id: 15,
@@ -232,7 +232,7 @@ export default function FindJob({ auth }) {
             salary: "$20,000 to $25,000",
             company: "Google Inc.",
             location: "Dhaka, Bangladesh",
-            logo: "https://api.dicebear.com/7.x/identicon/svg?seed=google",
+            logo: "/images/about/google.svg",
         },
     ];
 
@@ -389,9 +389,11 @@ export default function FindJob({ auth }) {
                                                     src={job.logo}
                                                     alt={job.company}
                                                     className="w-5 h-5 object-contain"
+                                                    loading="lazy"
+                                                    decoding="async"
                                                     onError={(e) => {
                                                         e.target.src =
-                                                            "https://api.dicebear.com/7.x/identicon/svg?seed=google";
+                                                            "/images/about/google.svg";
                                                     }}
                                                 />
                                             </div>

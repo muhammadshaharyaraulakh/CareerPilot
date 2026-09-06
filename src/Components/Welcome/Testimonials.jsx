@@ -8,7 +8,7 @@ export default function Testimonials() {
             id: 1,
             name: 'Robert Fox',
             role: 'UI/UX Designer',
-            avatar: '/images/testimonials/avatar1.png',
+            avatar: '/images/testimonials/avatar1.webp',
             quote: 'Finding my ideal UI/UX design position took less than a week. The platform match algorithm connected me directly with top tech employers!',
             rating: 5,
         },
@@ -16,7 +16,7 @@ export default function Testimonials() {
             id: 2,
             name: 'Bessie Cooper',
             role: 'Creative Director',
-            avatar: '/images/testimonials/avatar2.png',
+            avatar: '/images/testimonials/avatar2.webp',
             quote: 'As a creative director, hiring qualified candidates used to take months. Jobpilot streamlined our entire recruitment workflow effortlessly.',
             rating: 5,
         },
@@ -24,7 +24,7 @@ export default function Testimonials() {
             id: 3,
             name: 'Jane Cooper',
             role: 'Photographer',
-            avatar: '/images/testimonials/avatar3.png',
+            avatar: '/images/testimonials/avatar3.webp',
             quote: 'The career guidance and seamless application process helped me transition into a high-paying photography role smoothly.',
             rating: 5,
         },
@@ -32,7 +32,7 @@ export default function Testimonials() {
             id: 4,
             name: 'Eleanor Pena',
             role: 'Software Engineer',
-            avatar: '/images/testimonials/avatar4.png',
+            avatar: '/images/testimonials/avatar4.webp',
             quote: 'I landed my dream software engineering job at a top tech startup! The application tracker and real-time updates were game-changers.',
             rating: 5,
         },
@@ -40,7 +40,7 @@ export default function Testimonials() {
             id: 5,
             name: 'Guy Hawkins',
             role: 'Product Manager',
-            avatar: '/images/testimonials/avatar5.png',
+            avatar: '/images/testimonials/avatar5.webp',
             quote: 'We posted our product manager vacancy and received top-tier applicants within 24 hours. Truly an exceptional hiring platform.',
             rating: 5,
         },
@@ -48,7 +48,7 @@ export default function Testimonials() {
             id: 6,
             name: 'Kristin Watson',
             role: 'Data Scientist',
-            avatar: '/images/testimonials/avatar6.png',
+            avatar: '/images/testimonials/avatar6.webp',
             quote: 'Jobpilot provided accurate market salary insights and verified job openings that helped me secure a senior data scientist role.',
             rating: 5,
         },
@@ -164,9 +164,11 @@ export default function Testimonials() {
                                                 src={item.avatar}
                                                 alt={item.name}
                                                 className="w-11 h-11 rounded-full object-cover border border-gray-100 flex-shrink-0"
+                                                loading="lazy"
+                                                decoding="async"
                                                 onError={(e) => {
                                                     e.target.onerror = null;
-                                                    e.target.src = `https://ui-avatars.com/api/?name=${encodeURIComponent(item.name)}`;
+                                                    e.target.src = '/images/testimonials/avatar1.webp';
                                                 }}
                                             />
                                             <div className="flex flex-col justify-center min-w-0">

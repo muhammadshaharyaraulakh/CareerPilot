@@ -187,11 +187,13 @@ export default function Login({ status, canResetPassword }) {
                         </div>
                     </div>
 
-                    {}
+                    {/* Right Column: Illustration */}
                     <div className="hidden lg:flex lg:col-span-6 xl:col-span-6 items-center justify-center">
                         <img
-                            src="/images/auth/login.png"
+                            src="/images/auth/login.webp"
                             alt="Jobpilot Login Illustration"
+                            fetchPriority="high"
+                            decoding="async"
                             className="w-full max-w-[540px] h-auto object-contain mx-auto rounded-none"
                         />
                     </div>

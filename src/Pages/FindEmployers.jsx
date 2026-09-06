@@ -47,12 +47,12 @@ export default function FindEmployers({ auth }) {
         location: "Dhaka, Bangladesh",
         openPositions: 3,
         logo: [
-            "https://api.dicebear.com/7.x/identicon/svg?seed=dribbble",
-            "https://api.dicebear.com/7.x/identicon/svg?seed=google",
-            "https://api.dicebear.com/7.x/identicon/svg?seed=facebook",
-            "https://api.dicebear.com/7.x/identicon/svg?seed=apple",
-            "https://api.dicebear.com/7.x/identicon/svg?seed=microsoft",
-            "https://api.dicebear.com/7.x/identicon/svg?seed=upwork"
+            "/images/about/dribbble.svg",
+            "/images/about/google.svg",
+            "/images/about/facebook.svg",
+            "/images/about/apple.svg",
+            "/images/about/microsoft.svg",
+            "/images/about/amazon.svg",
         ][index % 6],
         color: [
             "bg-[#EA4C89]",

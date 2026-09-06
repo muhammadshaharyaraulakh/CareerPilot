@@ -17,12 +17,14 @@ export default function DualBanner() {
                 >
                     {}
                     <img
-                        src="/images/banners/candidate_banner.png"
+                        src="/images/banners/candidate_banner.webp"
                         alt="Candidate Workspace"
+                        loading="lazy"
+                        decoding="async"
                         className="absolute inset-0 w-full h-full object-cover object-right pointer-events-none transition-transform duration-500 group-hover:scale-105"
                     />
 
-                    {}
+                    {/* Content Left */}
                     <div className="relative z-10 max-w-[55%] sm:max-w-[50%] flex flex-col justify-between h-full">
                         <div>
                             <h3 className="text-xl sm:text-2xl lg:text-3xl font-normal text-[#18191C] mb-2 sm:mb-3 leading-tight">
@@ -43,7 +45,7 @@ export default function DualBanner() {
                     </div>
                 </motion.div>
 
-                {}
+                {/* Right Banner - Employers */}
                 <motion.div
                     initial={{ opacity: 0, x: 40 }}
                     whileInView={{ opacity: 1, x: 0 }}
@@ -52,10 +54,12 @@ export default function DualBanner() {
                     whileHover={{ scale: 1.01 }}
                     className="bg-[#0066CC] rounded-2xl p-6 sm:p-8 lg:p-10 relative overflow-hidden flex flex-col justify-between min-h-[220px] sm:min-h-[260px] group shadow-sm hover:shadow-md transition-shadow duration-200"
                 >
-                    {}
+                    {/* Background Graphic */}
                     <img
-                        src="/images/banners/employer_banner.png"
+                        src="/images/banners/employer_banner.webp"
                         alt="Employer"
+                        loading="lazy"
+                        decoding="async"
                         className="absolute inset-0 w-full h-full object-cover object-right pointer-events-none transition-transform duration-500 group-hover:scale-105"
                     />
 

@@ -353,9 +353,11 @@ export default function MainNavbar({ auth }) {
                                     <div className="flex items-center gap-3 px-1 py-2">
                                         <div className="w-10 h-10 rounded-full overflow-hidden border border-gray-200 shrink-0 bg-gray-100">
                                             <img
-                                                src={currentUser?.profile_picture || currentUser?.avatar || 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80'}
+                                                src={currentUser?.profile_picture || currentUser?.avatar || '/images/users/avatar.webp'}
                                                 alt={currentUser.name}
                                                 className="w-full h-full object-cover"
+                                                loading="lazy"
+                                                decoding="async"
                                             />
                                         </div>
                                         <div className="flex flex-col overflow-hidden">

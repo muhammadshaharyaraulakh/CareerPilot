@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 export default function ComingSoon() {
     const [email, setEmail] = useState("");
     const [subscribed, setSubscribed] = useState(false);
-    const [imgSrc, setImgSrc] = useState("/images/banners/ComingSoon.png");
+    const [imgSrc, setImgSrc] = useState("/images/banners/ComingSoon.webp");
 
     const handleSubscribe = (e) => {
         e.preventDefault();
@@ -149,15 +149,9 @@ export default function ComingSoon() {
                             >
                                 <motion.img
                                     src={imgSrc}
+                                    decoding="async"
                                     onError={() => {
-                                        if (
-                                            imgSrc ===
-                                            "/images/banners/ComingSoon.png"
-                                        ) {
-                                            setImgSrc(
-                                                "/images/banner/ComingSoon.png"
-                                            );
-                                        }
+                                        setImgSrc("/images/banners/illustration.svg");
                                     }}
                                     alt="Our website is under construction"
                                     animate={{ y: [0, -8, 0] }}

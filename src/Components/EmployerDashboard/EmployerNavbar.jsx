@@ -36,9 +36,11 @@ export default function EmployerNavbar({ userCompany = "Instagram" }) {
                     <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gradient-to-tr from-[#FFB703] via-[#FF006E] to-[#8338EC] p-[2px] shadow-xs cursor-pointer shrink-0">
                         <div className="w-full h-full rounded-full bg-white flex items-center justify-center overflow-hidden">
                             <img
-                                src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=150&auto=format&fit=crop&q=80"
+                                src="/images/users/employer.webp"
                                 alt={userCompany}
                                 className="w-6 h-6 object-contain"
+                                loading="lazy"
+                                decoding="async"
                                 onError={(e) => {
                                     e.target.style.display = 'none';
                                 }}

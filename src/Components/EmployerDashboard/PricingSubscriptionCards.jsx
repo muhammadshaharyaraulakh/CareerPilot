@@ -70,8 +70,10 @@ export default function PricingSubscriptionCards({ onSelectPlan }) {
                 {}
                 <div className="shrink-0 w-full lg:w-auto flex justify-center lg:justify-end">
                     <img
-                        src="/images/banners/job.png"
+                        src="/images/banners/job.webp"
                         alt="Post a Job Illustration"
+                        loading="lazy"
+                        decoding="async"
                         className="w-48 sm:w-56 md:w-64 lg:w-72 h-auto object-contain max-h-44 sm:max-h-52"
                     />
                 </div>

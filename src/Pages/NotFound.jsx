@@ -7,7 +7,7 @@ import MainNavbar from "@/Components/Welcome/MainNavbar";
 import Footer from "@/Components/Welcome/Footer";
 
 export default function NotFound({ auth }) {
-    const [imgSrc, setImgSrc] = useState("/images/banners/404.png");
+    const [imgSrc, setImgSrc] = useState("/images/banners/illustration.svg");
 
     const handleGoBack = () => {
         if (window.history.length > 1) {

@@ -182,47 +182,55 @@ export default function About({ auth }) {
                             viewport={{ once: true, margin: "-50px" }}
                             className="grid grid-cols-1 md:grid-cols-12 gap-3 min-[360px]:gap-4 sm:gap-6 items-stretch"
                         >
-                            {}
+                            {/* Left Column - Large Image */}
                             <motion.div
                                 variants={fadeInLeft}
                                 className="md:col-span-5 overflow-hidden h-[280px] min-[360px]:h-[320px] sm:h-[400px] md:h-[450px]"
                             >
                                 <img
-                                    src="/images/about/about-1.png"
+                                    src="/images/about/about-1.webp"
                                     alt="Team Working"
+                                    loading="lazy"
+                                    decoding="async"
                                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-500 rounded-none border-0 outline-none"
                                 />
                             </motion.div>
 
-                            {}
+                            {/* Middle Column - Two Stacked Images */}
                             <motion.div
                                 variants={scaleUp}
                                 className="md:col-span-3 flex flex-col gap-3 min-[360px]:gap-4 sm:gap-6"
                             >
                                 <div className="overflow-hidden h-[134px] min-[360px]:h-[152px] sm:h-[188px] md:h-[213px]">
                                     <img
-                                        src="/images/about/about-2.png"
+                                        src="/images/about/about-2.webp"
                                         alt="Office Discussion"
+                                        loading="lazy"
+                                        decoding="async"
                                         className="w-full h-full object-cover hover:scale-105 transition-transform duration-500 rounded-none border-0 outline-none"
                                     />
                                 </div>
                                 <div className="overflow-hidden h-[134px] min-[360px]:h-[152px] sm:h-[188px] md:h-[213px]">
                                     <img
-                                        src="/images/about/about-3.png"
+                                        src="/images/about/about-3.webp"
                                         alt="Remote Meeting"
+                                        loading="lazy"
+                                        decoding="async"
                                         className="w-full h-full object-cover hover:scale-105 transition-transform duration-500 rounded-none border-0 outline-none"
                                     />
                                 </div>
                             </motion.div>
 
-                            {}
+                            {/* Right Column - Large Image */}
                             <motion.div
                                 variants={fadeInRight}
                                 className="md:col-span-4 overflow-hidden h-[280px] min-[360px]:h-[320px] sm:h-[400px] md:h-[450px]"
                             >
                                 <img
-                                    src="/images/about/about-4.png"
+                                    src="/images/about/about-4.webp"
                                     alt="Team Collaboration"
+                                    loading="lazy"
+                                    decoding="async"
                                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-500 rounded-none border-0 outline-none"
                                 />
                             </motion.div>

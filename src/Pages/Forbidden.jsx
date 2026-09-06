@@ -6,7 +6,7 @@ import MainNavbar from "@/Components/Welcome/MainNavbar";
 import Footer from "@/Components/Welcome/Footer";
 
 export default function Forbidden({ auth }) {
-    const [imgSrc, setImgSrc] = useState("/images/banners/403.png");
+    const [imgSrc, setImgSrc] = useState("/images/banners/403.webp");
 
     const handleGoBack = () => {
         if (window.history.length > 1) {

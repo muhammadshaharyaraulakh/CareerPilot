@@ -260,9 +260,9 @@ export const MOCK_BLOGS = [
         date: "12 Aug, 2026",
         author: "Sarah Jenkins",
         authorRole: "Technical Recruiter",
-        authorAvatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+        authorAvatar: "/images/blog/author-1.webp",
         readTime: "6 min read",
-        image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&auto=format&fit=crop&q=80",
+        image: "/images/blog/blog-1.webp",
         excerpt: "Preparing for a tech interview in 2026 requires more than just knowing syntax. Discover how to highlight problem-solving skills, system design, and collaborative communication.",
         content: `
             <p>Landing a job as a senior developer or frontend specialist in today's competitive landscape demands a strategic mix of technical depth and polished communication. Here are 10 actionable insights from top tech recruiters:</p>
@@ -279,9 +279,9 @@ export const MOCK_BLOGS = [
         date: "08 Aug, 2026",
         author: "Alex Rivers",
         authorRole: "AI Lead Architect",
-        authorAvatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+        authorAvatar: "/images/blog/author-2.webp",
         readTime: "4 min read",
-        image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&auto=format&fit=crop&q=80",
+        image: "/images/blog/blog-2.webp",
         excerpt: "Explore how automated resume parsing, skill matching algorithms, and interactive candidate profile wizards are revolutionizing recruitment for global companies.",
         content: `
             <p>Artificial intelligence is redefining how candidates find opportunities and how companies source top talent. With automated skills verification and real-time candidate matching, hiring velocity has accelerated by over 40%.</p>
@@ -294,7 +294,7 @@ export const MOCK_USER = {
     name: "Alex Morgan",
     email: "alex.morgan@example.com",
     role: "candidate",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    avatar: "/images/users/avatar.webp",
     phone: "+1 (555) 234-5678",
     headline: "Senior Frontend Engineer & UI/UX Specialist",
     biography: "Passionate software engineer with 6+ years of experience building modern, accessible, and ultra-responsive web applications using React, Tailwind CSS, and TypeScript.",

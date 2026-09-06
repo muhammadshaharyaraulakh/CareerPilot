@@ -153,11 +153,13 @@ export default function ResetPassword({ token, email }) {
                         </div>
                     </div>
 
-                    {}
+                    {/* Right Column: Illustration */}
                     <div className="hidden lg:flex lg:col-span-6 xl:col-span-6 items-center justify-center">
                         <img
-                            src="/images/auth/resetPassword.png"
+                            src="/images/auth/resetPassword.webp"
                             alt="Reset Password Illustration"
+                            fetchPriority="high"
+                            decoding="async"
                             className="w-full max-w-[540px] h-auto object-contain mx-auto rounded-none"
                         />
                     </div>

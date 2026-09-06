@@ -1,1 +1,0 @@
-import{c as e,t}from"./app-BVZBqovn.js";import n from"./CompanyDashboard-CoQhKQtW.js";e();var r=t();function i(e){return(0,r.jsx)(n,{...e})}export{i as default};

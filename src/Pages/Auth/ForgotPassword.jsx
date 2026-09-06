@@ -103,11 +103,13 @@ export default function ForgotPassword({ status }) {
                         </div>
                     </div>
 
-                    {}
+                    {/* Right Column: Illustration */}
                     <div className="hidden lg:flex lg:col-span-6 xl:col-span-6 items-center justify-center">
                         <img
-                            src="/images/auth/forgotPassword.png"
+                            src="/images/auth/forgotPassword.webp"
                             alt="Forgot Password Illustration"
+                            fetchPriority="high"
+                            decoding="async"
                             className="w-full max-w-[540px] h-auto object-contain mx-auto rounded-none"
                         />
                     </div>
