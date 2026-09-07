@@ -25,8 +25,6 @@ import Login from './Pages/Auth/Login';
 import Register from './Pages/Auth/Register';
 import ForgotPassword from './Pages/Auth/ForgotPassword';
 import ResetPassword from './Pages/Auth/ResetPassword';
-import VerifyEmail from './Pages/Auth/VerifyEmail';
-import ConfirmPassword from './Pages/Auth/ConfirmPassword';
 import Edit from './Pages/Profile/Edit';
 
 function MainAppRoutes() {
@@ -65,8 +63,6 @@ function MainAppRoutes() {
             <Route path="/register" element={<Register />} />
             <Route path="/forgot-password" element={<ForgotPassword />} />
             <Route path="/reset-password" element={<ResetPassword token="demo-token" email="user@example.com" />} />
-            <Route path="/verify-email" element={<VerifyEmail status="verification-link-sent" />} />
-            <Route path="/confirm-password" element={<ConfirmPassword />} />
             <Route path="/profile" element={<Edit auth={authProp} mustVerifyEmail={false} status={null} />} />
 
             <Route path="*" element={<NotFound />} />

@@ -49,7 +49,7 @@ export default function Forbidden({ auth }) {
 
     return (
         <>
-            <Head title="403 Access Denied - CareerPilot" />
+            <Head title="403 Access Denied - JobPilot" />
 
             <div className="min-h-screen w-screen max-w-full overflow-x-hidden bg-white text-[#18191C] font-sans flex flex-col justify-between antialiased selection:bg-[#0A65CC]/10 selection:text-[#0A65CC]">
                 {}

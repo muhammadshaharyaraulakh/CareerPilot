@@ -77,9 +77,6 @@ export default function MainNavbar({ auth }) {
                 { name: "Register", href: "/register" },
                 { name: "Forgot Password", href: "/forgot-password" },
                 { name: "Reset Password", href: "/reset-password" },
-                { name: "Verify Email", href: "/verify-email" },
-                { name: "Confirm Password", href: "/confirm-password" },
-                { name: "Edit Profile", href: "/profile" },
             ]
         },
         {
@@ -164,7 +161,6 @@ export default function MainNavbar({ auth }) {
                                 isPagesDropdownOpen ? "text-[#0A65CC] bg-[#E8F1FF]" : "text-[#18191C] hover:text-[#0A65CC] hover:bg-gray-100"
                             }`}
                         >
-                            <Layers className="w-4 h-4 text-[#0A65CC]" />
                             <span>Pages</span>
                             <ChevronDownIcon className={`w-4 h-4 transition-transform duration-200 ${isPagesDropdownOpen ? 'rotate-180 text-[#0A65CC]' : 'text-[#5E6670]'}`} />
                         </button>

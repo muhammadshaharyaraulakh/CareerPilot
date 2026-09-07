@@ -1,8 +1,8 @@
 {
     "private": true,
-    "name": "careerpilot",
+    "name": "jobpilot",
     "version": "1.0.0",
-    "description": "CareerPilot is a production-inspired frontend Job Portal application built with React, Tailwind CSS, and Vite. It provides a seamless hiring experience with recruiter and candidate dashboards, job management, resume management, smart search, and a modern, responsive architecture designed for recruitment platforms.",
+    "description": "JobPilot is a production-inspired frontend Job Portal application built with React, Tailwind CSS, and Vite. It provides a seamless hiring experience with recruiter and candidate dashboards, job management, resume management, smart search, and a modern, responsive architecture designed for recruitment platforms.",
     "type": "module",
     "scripts": {
         "dev": "vite",
@@ -19,7 +19,7 @@
         "vite": "^5.0.0"
     },
     "dependencies": {
-        "@fontsource/inter": "^5.3.0",
+        "@fontsource/plus-jakarta-sans": "^5.3.0",
         "@heroicons/react": "^2.2.0",
         "axios": "^1.19.0",
         "framer-motion": "^12.42.2",

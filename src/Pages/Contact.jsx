@@ -56,7 +56,7 @@ export default function Contact({ auth }) {
 
     return (
         <>
-            <Head title="Contact Us - CareerPilot" />
+            <Head title="Contact Us - JobPilot" />
 
             <div className="min-h-screen w-screen max-w-full overflow-x-hidden bg-white text-[#18191C] font-sans flex flex-col justify-between antialiased selection:bg-[#0A65CC]/10 selection:text-[#0A65CC]">
                 {}
@@ -120,7 +120,7 @@ export default function Contact({ auth }) {
 
                             <motion.div variants={fadeInUp}>
                                 <a
-                                    href="mailto:support@careerpilot.com"
+                                    href="mailto:support@jobpilot.com"
                                     className="h-12 px-6 bg-[#0A65CC] hover:bg-[#0852A8] text-white font-semibold text-xs sm:text-sm  transition-all inline-flex items-center justify-center gap-2 cursor-pointer shadow-sm active:scale-[0.98]"
                                 >
                                     Email Support

@@ -10,4 +10,16 @@ export default defineConfig({
             '@inertiajs/react': path.resolve(__dirname, './src/utils/navigationShim.jsx'),
         },
     },
+    build: {
+        rollupOptions: {
+            output: {
+                manualChunks: {
+                    'vendor-react': ['react', 'react-dom', 'react-router-dom'],
+                    'vendor-framer': ['framer-motion'],
+                    'vendor-icons': ['lucide-react', '@heroicons/react/24/outline'],
+                },
+            },
+        },
+        chunkSizeWarningLimit: 800,
+    },
 });

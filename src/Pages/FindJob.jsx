@@ -266,7 +266,7 @@ export default function FindJob({ auth }) {
 
     return (
         <div className="min-h-screen w-screen max-w-full overflow-x-hidden bg-[#F1F2F4]/40 text-[#18191C] font-sans flex flex-col justify-between antialiased">
-            <Head title="Find Job | CareerPilot" />
+            <Head title="Find Job | JobPilot" />
 
             {}
             <TopHeader activeLink="Find Job" />

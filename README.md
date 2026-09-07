@@ -1,6 +1,6 @@
-# CareerPilot - Modern Job Portal Frontend
+# JobPilot - Modern Job Portal Frontend
 
-CareerPilot is a production-inspired frontend Job Portal built with **React**, **Tailwind CSS**, and **Vite**. It provides a seamless hiring experience with recruiter and candidate dashboards, job management, resume uploads, smart search, interactive navigation, and a modern, responsive architecture designed for recruitment platforms.
+JobPilot is a production-inspired frontend Job Portal built with **React**, **Tailwind CSS**, and **Vite**. It provides a seamless hiring experience with recruiter and candidate dashboards, job management, resume uploads, smart search, interactive navigation, and a modern, responsive architecture designed for recruitment platforms.
 
 ## Key Features
 

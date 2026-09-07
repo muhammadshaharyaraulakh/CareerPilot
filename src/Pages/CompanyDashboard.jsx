@@ -63,7 +63,7 @@ export default function CompanyDashboard({ auth }) {
 
     return (
         <div className="min-h-screen bg-white flex flex-col font-sans text-[#18191C] antialiased">
-            <Head title="Employers Dashboard - CareerPilot" />
+            <Head title="Employers Dashboard - JobPilot" />
 
             {}
             <TopHeader activeLink="Employers" />

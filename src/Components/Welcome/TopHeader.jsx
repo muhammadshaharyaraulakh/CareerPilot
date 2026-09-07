@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from '@inertiajs/react';
-import { PhoneIcon, ChevronDownIcon } from '@heroicons/react/24/outline';
 
 export default function TopHeader({ activeLink = 'Home' }) {
     const navItems = [
@@ -16,7 +15,7 @@ export default function TopHeader({ activeLink = 'Home' }) {
         <div className="hidden min-[576px]:block w-full bg-[#F1F2F4] border-b border-gray-200/80 text-xs sm:text-sm text-[#5E6670] px-4 sm:px-6 lg:px-8 transition-colors duration-150">
             <div className="max-w-[1320px] mx-auto">
                 <div className="flex items-center justify-between h-[44px]">
-                    <nav className="flex items-center gap-3 sm:gap-6 md:gap-8 overflow-x-auto w-full min-[950px]:w-auto no-scrollbar h-full justify-between min-[950px]:justify-start">
+                    <nav className="flex items-center gap-3 sm:gap-6 md:gap-8 overflow-x-auto w-full no-scrollbar h-full justify-start">
                         {navItems.map((item) => {
                             const isActive = activeLink.toLowerCase() === item.name.toLowerCase();
                             return (
@@ -34,44 +33,6 @@ export default function TopHeader({ activeLink = 'Home' }) {
                             );
                         })}
                     </nav>
-
-                    <div className="hidden min-[950px]:flex items-center gap-4 sm:gap-6 text-xs text-[#18191C] font-medium shrink-0">
-                        <div className="flex items-center gap-2 hover:text-[#0A65CC] cursor-pointer transition-colors">
-                            <PhoneIcon className="w-4 h-4 text-[#18191C]" />
-                            <span>+92 3104510283</span>
-                        </div>
-                        
-                        <div className="flex items-center gap-1.5 hover:text-[#0A65CC] cursor-pointer transition-colors">
-                            <span className="flex items-center overflow-hidden rounded-[2px] w-5 h-3.5 shadow-xs relative">
-                                <img
-                                    src="/images/flags/pk.svg"
-                                    alt="Pakistan Flag"
-                                    className="w-full h-full object-cover"
-                                    onError={(e) => {
-                                        e.target.style.display = 'none';
-                                        if (e.target.nextElementSibling) {
-                                            e.target.nextElementSibling.style.display = 'block';
-                                        }
-                                    }}
-                                />
-                                <svg
-                                    viewBox="0 0 300 200"
-                                    className="hidden w-full h-full object-cover"
-                                >
-                                    <rect width="300" height="200" fill="#01411C" />
-                                    <rect width="75" height="200" fill="#FFFFFF" />
-                                    <circle cx="187.5" cy="100" r="45" fill="#FFFFFF" />
-                                    <circle cx="198" cy="92" r="40" fill="#01411C" />
-                                    <polygon
-                                        points="198,62 203,77 218,77 206,86 210,101 198,92 186,101 190,86 178,77 193,77"
-                                        fill="#FFFFFF"
-                                    />
-                                </svg>
-                            </span>
-                            <span>Pakistan</span>
-                            <ChevronDownIcon className="w-3.5 h-3.5 text-[#5E6670]" />
-                        </div>
-                    </div>
                 </div>
             </div>
         </div>

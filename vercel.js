@@ -1,6 +1,6 @@
 /**
  * Vercel Image Optimization & Deployment Configuration
- * CareerPilot SPA
+ * JobPilot SPA
  */
 export default {
   cleanUrls: true,

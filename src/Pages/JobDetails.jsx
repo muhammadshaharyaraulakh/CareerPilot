@@ -43,7 +43,7 @@ export default function JobDetails({ auth }) {
 
     return (
         <div className="min-h-screen w-screen max-w-full overflow-x-hidden bg-[#F1F2F4]/30 text-[#18191C] font-sans flex flex-col justify-between antialiased">
-            <Head title="Job Details | Senior UX Designer | CareerPilot" />
+            <Head title="Job Details | Senior UX Designer | JobPilot" />
 
             {}
             <TopHeader activeLink="Find Job" />

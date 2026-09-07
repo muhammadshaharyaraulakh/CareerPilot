@@ -35,6 +35,14 @@ export default function PopularVacancies({ categories = [] }) {
         { id: 10, title: 'Management Analysis', positions: '93,046 Open Positions' },
         { id: 11, title: 'IT Manager', positions: '50,963 Open Positions' },
         { id: 12, title: 'Operations Research Analysis', positions: '16,627 Open Positions' },
+        { id: 13, title: 'Frontend Developer', positions: '38,910 Open Positions' },
+        { id: 14, title: 'Cloud Solutions Architect', positions: '22,400 Open Positions' },
+        { id: 15, title: 'Product Designer', positions: '19,850 Open Positions' },
+        { id: 16, title: 'DevOps Engineer', positions: '24,310 Open Positions' },
+        { id: 17, title: 'Cyber Security Analyst', positions: '17,920 Open Positions' },
+        { id: 18, title: 'Machine Learning Engineer', positions: '31,450 Open Positions' },
+        { id: 19, title: 'Human Resources Specialist', positions: '14,280 Open Positions' },
+        { id: 20, title: 'Marketing Director', positions: '11,640 Open Positions' },
     ];
 
     const listToDisplay = categories && categories.length > 0

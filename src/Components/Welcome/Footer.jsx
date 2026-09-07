@@ -134,7 +134,7 @@ export default function Footer() {
                     className="pt-6 sm:pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-[#5E6670]"
                 >
                     <p className="text-center sm:text-left">
-                        @ 2021 CareerPilot | Job Portal. All rights Reserved
+                        @ 2021 JobPilot | Job Portal. All rights Reserved
                     </p>
 
                     <div className="flex items-center gap-5 text-[#767E94]">

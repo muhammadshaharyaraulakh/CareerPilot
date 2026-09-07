@@ -50,7 +50,7 @@ export default function ComingSoon() {
 
     return (
         <>
-            <Head title="Coming Soon - CareerPilot" />
+            <Head title="Coming Soon - JobPilot" />
 
             <div className="min-h-screen w-screen max-w-full overflow-x-hidden bg-white text-[#18191C] font-sans flex flex-col justify-between p-4 sm:p-8 lg:p-12 antialiased selection:bg-[#0A65CC]/10 selection:text-[#0A65CC]">
                 {}

@@ -37,9 +37,9 @@ export default function DualBanner() {
 
                         <a
                             href="#"
-                            className="inline-flex items-center justify-center h-[50px] px-6 text-base font-medium text-[#0A65CC] bg-white border border-[#CEE0F5] hover:bg-[#E7F0FA] rounded-md transition-colors"
+                            className="inline-flex items-center justify-center gap-2 h-[50px] px-6 text-base font-medium text-white bg-[#0A65CC] hover:bg-[#0851A8] rounded-md transition-colors"
                         >
-                            <span>Register </span>
+                            <span>Register</span>
                             <ArrowRightIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
                         </a>
                     </div>

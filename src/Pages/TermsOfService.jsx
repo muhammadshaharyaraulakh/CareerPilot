@@ -59,7 +59,7 @@ export default function TermsOfService({ auth }) {
 
     return (
         <>
-            <Head title="Terms & Condition | CareerPilot" />
+            <Head title="Terms & Condition | JobPilot" />
             <div className="min-h-screen w-screen max-w-full overflow-x-hidden bg-white text-[#18191C] font-sans flex flex-col antialiased selection:bg-transparent selection:text-[#0A65CC]">
                 {}
                 <TopHeader />
@@ -105,10 +105,10 @@ export default function TermsOfService({ auth }) {
 
                                 <div className="space-y-4 text-sm sm:text-base text-[#5E6670] leading-relaxed">
                                     <p>
-                                        Welcome to CareerPilot. By accessing or using our website, services, applications, and tools, you agree to be bound by these Terms of Service. Please read these terms carefully before registering an account or posting jobs on our platform. If you do not agree to all of these terms, you may not access or use CareerPilot.
+                                        Welcome to JobPilot. By accessing or using our website, services, applications, and tools, you agree to be bound by these Terms of Service. Please read these terms carefully before registering an account or posting jobs on our platform. If you do not agree to all of these terms, you may not access or use JobPilot.
                                     </p>
                                     <p>
-                                        CareerPilot provides a digital recruitment network connecting job candidates with hiring organizations. You must be at least 18 years of age or possess legal parental consent in your jurisdiction to create an account and utilize our recruitment tools.
+                                        JobPilot provides a digital recruitment network connecting job candidates with hiring organizations. You must be at least 18 years of age or possess legal parental consent in your jurisdiction to create an account and utilize our recruitment tools.
                                     </p>
 
                                     <ul className="space-y-3 pt-2 pl-1">
@@ -127,7 +127,7 @@ export default function TermsOfService({ auth }) {
                                         <li className="flex items-start gap-3">
                                             <span className="w-1.5 h-1.5 rounded-full bg-[#5E6670] mt-2.5 shrink-0" />
                                             <span>
-                                                Candidates agree that resumes, work histories, certifications, and portfolio links uploaded to CareerPilot are accurate representations of their skills.
+                                                Candidates agree that resumes, work histories, certifications, and portfolio links uploaded to JobPilot are accurate representations of their skills.
                                             </span>
                                         </li>
                                         <li className="flex items-start gap-3">
@@ -139,13 +139,13 @@ export default function TermsOfService({ auth }) {
                                         <li className="flex items-start gap-3">
                                             <span className="w-1.5 h-1.5 rounded-full bg-[#5E6670] mt-2.5 shrink-0" />
                                             <span>
-                                                CareerPilot reserves the right to suspend or terminate accounts that violate our community safety standards or engage in spamming.
+                                                JobPilot reserves the right to suspend or terminate accounts that violate our community safety standards or engage in spamming.
                                             </span>
                                         </li>
                                     </ul>
 
                                     <p className="pt-2">
-                                        CareerPilot grants users a non-exclusive, non-transferable, revocable license to access our platform strictly in accordance with these terms. Any unauthorized scraping, data mining, or commercial redistribution of job listings is strictly prohibited.
+                                        JobPilot grants users a non-exclusive, non-transferable, revocable license to access our platform strictly in accordance with these terms. Any unauthorized scraping, data mining, or commercial redistribution of job listings is strictly prohibited.
                                     </p>
                                 </div>
                             </motion.section>
@@ -165,17 +165,17 @@ export default function TermsOfService({ auth }) {
 
                                 <div className="space-y-4 text-sm sm:text-base text-[#5E6670] leading-relaxed">
                                     <p>
-                                        In no event shall CareerPilot, its parent company, directors, officers, or partners be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your access to or inability to access our services.
+                                        In no event shall JobPilot, its parent company, directors, officers, or partners be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your access to or inability to access our services.
                                     </p>
                                     <p>
-                                        While we strive to ensure high availability and continuous server uptime, CareerPilot does not guarantee uninterrupted operation. Maintenance windows, software updates, or unexpected network disruptions may occur without prior notice.
+                                        While we strive to ensure high availability and continuous server uptime, JobPilot does not guarantee uninterrupted operation. Maintenance windows, software updates, or unexpected network disruptions may occur without prior notice.
                                     </p>
 
                                     <ul className="space-y-3 pt-2 pl-1">
                                         <li className="flex items-start gap-3">
                                             <span className="w-1.5 h-1.5 rounded-full bg-[#5E6670] mt-2.5 shrink-0" />
                                             <span>
-                                                CareerPilot does not endorse or guarantee the hiring decisions made by employers or the employment offers made to candidates.
+                                                JobPilot does not endorse or guarantee the hiring decisions made by employers or the employment offers made to candidates.
                                             </span>
                                         </li>
                                         <li className="flex items-start gap-3">
@@ -187,13 +187,13 @@ export default function TermsOfService({ auth }) {
                                         <li className="flex items-start gap-3">
                                             <span className="w-1.5 h-1.5 rounded-full bg-[#5E6670] mt-2.5 shrink-0" />
                                             <span>
-                                                Third-party links, corporate logos, or external career portals displayed on CareerPilot are provided for convenience only.
+                                                Third-party links, corporate logos, or external career portals displayed on JobPilot are provided for convenience only.
                                             </span>
                                         </li>
                                         <li className="flex items-start gap-3">
                                             <span className="w-1.5 h-1.5 rounded-full bg-[#5E6670] mt-2.5 shrink-0" />
                                             <span>
-                                                Total liability for any direct claim arising out of our services shall not exceed the amount paid by you to CareerPilot in the preceding six months.
+                                                Total liability for any direct claim arising out of our services shall not exceed the amount paid by you to JobPilot in the preceding six months.
                                             </span>
                                         </li>
                                         <li className="flex items-start gap-3">
@@ -221,10 +221,10 @@ export default function TermsOfService({ auth }) {
 
                                 <div className="space-y-4 text-sm sm:text-base text-[#5E6670] leading-relaxed">
                                     <p>
-                                        CareerPilot employs industry-standard encryption protocols, SSL secure connections, and modern database access controls to safeguard user account information and personal data against unauthorized access, loss, or alteration.
+                                        JobPilot employs industry-standard encryption protocols, SSL secure connections, and modern database access controls to safeguard user account information and personal data against unauthorized access, loss, or alteration.
                                     </p>
                                     <p>
-                                        Users must immediately notify our technical support team upon discovering any suspicious activity, account breach, or unauthorized access attempts. CareerPilot will never ask for your account password via unprompted email communications.
+                                        Users must immediately notify our technical support team upon discovering any suspicious activity, account breach, or unauthorized access attempts. JobPilot will never ask for your account password via unprompted email communications.
                                     </p>
                                 </div>
                             </motion.section>
@@ -244,10 +244,10 @@ export default function TermsOfService({ auth }) {
 
                                 <div className="space-y-4 text-sm sm:text-base text-[#5E6670] leading-relaxed">
                                     <p>
-                                        Your privacy is fundamental to our service. CareerPilot collects personal information such as your name, email address, resume history, and job preferences solely to facilitate matching candidates with relevant employment opportunities.
+                                        Your privacy is fundamental to our service. JobPilot collects personal information such as your name, email address, resume history, and job preferences solely to facilitate matching candidates with relevant employment opportunities.
                                     </p>
                                     <p>
-                                        We do not sell your personal identification details to third-party marketing companies. Resume data uploaded to public candidate pools is visible only to verified employers registered on the CareerPilot network.
+                                        We do not sell your personal identification details to third-party marketing companies. Resume data uploaded to public candidate pools is visible only to verified employers registered on the JobPilot network.
                                     </p>
 
                                     <ul className="space-y-3 pt-2 pl-1">
@@ -285,8 +285,8 @@ export default function TermsOfService({ auth }) {
 
                                     <p className="pt-2">
                                         If you have questions or concerns regarding our terms or privacy policy, please contact our support team at{' '}
-                                        <a href="mailto:support@careerpilot.com" className="text-[#0A65CC] font-medium hover:underline">
-                                            support@careerpilot.com
+                                        <a href="mailto:support@jobpilot.com" className="text-[#0A65CC] font-medium hover:underline">
+                                            support@jobpilot.com
                                         </a>.
                                     </p>
                                 </div>

@@ -11,7 +11,7 @@ const faqData = [
         items: [
             {
                 id: 'acc-1',
-                question: 'How do I create a candidate or employer account on CareerPilot?',
+                question: 'How do I create a candidate or employer account on JobPilot?',
                 answer: 'Click the Sign In or Register button in the top navigation bar. Choose whether you are registering as a Job Seeker or an Employer, fill in your required details, and verify your email address to activate your account instantly.',
             },
             {
@@ -46,7 +46,7 @@ const faqData = [
         items: [
             {
                 id: 'emp-1',
-                question: 'How do I post a new job vacancy on CareerPilot?',
+                question: 'How do I post a new job vacancy on JobPilot?',
                 answer: 'Log in to your Employer Dashboard and click the Post A Job button. Enter the job title, job description, required skills, salary range, and location details, then submit your posting to go live immediately.',
             },
             {
@@ -144,7 +144,7 @@ export default function Faq({ auth }) {
 
     return (
         <>
-            <Head title="Frequently Asked Questions - CareerPilot" />
+            <Head title="Frequently Asked Questions - JobPilot" />
 
             <div className="min-h-screen w-screen max-w-full overflow-x-hidden bg-white text-[#18191C] font-sans flex flex-col justify-between antialiased selection:bg-[#0A65CC]/10 selection:text-[#0A65CC]">
                 {}

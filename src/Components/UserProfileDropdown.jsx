@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Link, usePage } from "@inertiajs/react";
-import { ChevronDown, LogOut, LayoutDashboard } from "lucide-react";
+import { LogOut, LayoutDashboard } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 export default function UserProfileDropdown({ auth, defaultName, defaultAvatar }) {
@@ -50,33 +50,16 @@ export default function UserProfileDropdown({ auth, defaultName, defaultAvatar }
             <button
                 type="button"
                 onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-                className="flex items-center gap-2.5 p-1 rounded-full sm:rounded-lg hover:bg-gray-100 transition-colors focus:outline-none cursor-pointer group"
+                className="w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden border-[5px] border-[#0A65CC] shrink-0 bg-[#0A65CC]/10 flex items-center justify-center focus:outline-none cursor-pointer p-0 shadow-xs"
                 aria-label="User profile menu"
             >
-                <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full overflow-hidden border border-[#E4E5E8] shrink-0 bg-[#0A65CC]/10 flex items-center justify-center">
-                    <img
-                        src={avatarUrl}
-                        alt={userName}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform"
-                        onError={(e) => {
-                            e.target.src = defaultImage;
-                        }}
-                    />
-                </div>
-
-                <div className="hidden sm:flex flex-col text-left">
-                    <span className="text-sm font-semibold text-[#18191C] leading-tight truncate max-w-[130px]">
-                        {userName}
-                    </span>
-                    <span className="text-xs text-[#767E94] capitalize">
-                        {userRole}
-                    </span>
-                </div>
-
-                <ChevronDown
-                    className={`w-4 h-4 text-[#767E94] transition-transform duration-200 ${
-                        isDropdownOpen ? "rotate-180 text-[#0A65CC]" : "group-hover:text-[#18191C]"
-                    }`}
+                <img
+                    src={avatarUrl}
+                    alt={userName}
+                    className="w-full h-full object-cover"
+                    onError={(e) => {
+                        e.target.src = defaultImage;
+                    }}
                 />
             </button>
 

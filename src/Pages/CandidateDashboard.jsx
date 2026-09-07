@@ -31,7 +31,7 @@ export default function CandidateDashboard({ auth }) {
 
     return (
         <div className="min-h-screen bg-white flex flex-col font-sans text-[#18191C] antialiased selection:bg-[#0A65CC] selection:text-white">
-            <Head title="Candidate Dashboard - CareerPilot" />
+            <Head title="Candidate Dashboard - JobPilot" />
 
             {}
             <TopHeader activeLink="Candidates" />

@@ -68,7 +68,7 @@ export default function About({ auth }) {
 
     return (
         <>
-            <Head title="About Us - CareerPilot" />
+            <Head title="About Us - JobPilot" />
 
             <div className="min-h-screen w-screen max-w-full overflow-x-hidden bg-white text-[#18191C] font-sans flex flex-col justify-between antialiased selection:bg-[#0A65CC]/10 selection:text-[#0A65CC]">
                 {}
@@ -104,7 +104,7 @@ export default function About({ auth }) {
                                     variants={fadeInUp}
                                     className="text-xs min-[360px]:text-sm sm:text-base text-[#5E6670] leading-relaxed w-full"
                                 >
-                                    CareerPilot is a next generation career ecosystem designed to empower candidates and streamline employer recruitment globally. Our highly skilled team of engineers, designers, product strategists, and career specialists work tirelessly to craft modern hiring tools, verified job matching, and transparent career pathways.
+                                    JobPilot is a next generation career ecosystem designed to empower candidates and streamline employer recruitment globally. Our highly skilled team of engineers, designers, product strategists, and career specialists work tirelessly to craft modern hiring tools, verified job matching, and transparent career pathways.
                                 </motion.p>
 
                                 <motion.p
@@ -132,7 +132,7 @@ export default function About({ auth }) {
                                     variants={fadeInUp}
                                     className="text-xs min-[360px]:text-sm sm:text-base text-[#5E6670] leading-relaxed w-full"
                                 >
-                                    For growing organizations and enterprise hiring teams, CareerPilot offers intuitive candidate discovery tools, direct messaging, and collaborative talent pipelines. By eliminating repetitive manual screening and focusing on skill based hiring, we empower companies to discover exceptional talent while saving time and resources.
+                                    For growing organizations and enterprise hiring teams, JobPilot offers intuitive candidate discovery tools, direct messaging, and collaborative talent pipelines. By eliminating repetitive manual screening and focusing on skill based hiring, we empower companies to discover exceptional talent while saving time and resources.
                                 </motion.p>
                             </motion.div>
                         </div>
@@ -268,7 +268,7 @@ export default function About({ auth }) {
                                         variants={fadeInUp}
                                         className="text-xs min-[360px]:text-sm sm:text-base text-[#5E6670] leading-relaxed mb-3 sm:mb-4"
                                     >
-                                        At CareerPilot, we believe that everyone
+                                        At JobPilot, we believe that everyone
                                         deserves a career that aligns with their
                                         passion, skills, and ambitions. We are
                                         dedicated to removing the friction from

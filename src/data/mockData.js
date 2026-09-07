@@ -7,6 +7,14 @@ export const MOCK_CATEGORIES = [
     { id: 6, name: "Account & Finance", openJobs: "16,842", icon: "Briefcase" },
     { id: 7, name: "Health & Care", openJobs: "28,200", icon: "HeartPulse" },
     { id: 8, name: "Data & Science", openJobs: "14,200", icon: "Database" },
+    { id: 9, name: "AI & Machine Learning", openJobs: "35,420", icon: "Cpu" },
+    { id: 10, name: "UI/UX Design", openJobs: "18,910", icon: "Layout" },
+    { id: 11, name: "Project Management", openJobs: "24,800", icon: "Kanban" },
+    { id: 12, name: "Customer Support", openJobs: "41,250", icon: "Headphones" },
+    { id: 13, name: "Sales & Business Dev", openJobs: "31,670", icon: "TrendingUp" },
+    { id: 14, name: "Writing & Translation", openJobs: "12,430", icon: "PenTool" },
+    { id: 15, name: "Cyber Security", openJobs: "19,850", icon: "Shield" },
+    { id: 16, name: "Cloud & DevOps", openJobs: "27,310", icon: "Cloud" },
 ];
 
 export const MOCK_JOBS = [
@@ -155,6 +163,84 @@ export const MOCK_JOBS = [
         ],
         requirements: [
             "Hands-on experience with AWS cloud services, Kubernetes, and Terraform."
+        ]
+    },
+    {
+        id: 7,
+        title: "Senior Full Stack Engineer",
+        type: "FULL TIME",
+        typeColor: "bg-[#E8F1FF] text-[#0A65CC]",
+        salary: "$85,000 to $120,000",
+        salaryPeriod: "USD / Yearly",
+        company: "Google Inc.",
+        companyId: 101,
+        location: "Mountain View, CA / Remote",
+        logo: "/images/about/google.svg",
+        category: "Code & Programming",
+        experience: "4-5 Years",
+        education: "Bachelor Degree",
+        postedDate: "14 Aug, 2026",
+        expirationDate: "14 Sep, 2026",
+        description: "Google is looking for a skilled Senior Full Stack Engineer to build scalable web applications and developer tools.",
+        responsibilities: [
+            "Develop high performance frontend interfaces and backend microservices.",
+            "Collaborate with product and UX teams to build delightful user experiences."
+        ],
+        requirements: [
+            "Proficiency in React, TypeScript, Node.js, and cloud architectures.",
+            "Strong foundation in data structures, algorithms, and system design."
+        ]
+    },
+    {
+        id: 8,
+        title: "Lead iOS Developer",
+        type: "FULL TIME",
+        typeColor: "bg-[#E8F1FF] text-[#0A65CC]",
+        salary: "$110,000 to $150,000",
+        salaryPeriod: "USD / Yearly",
+        company: "Apple Inc.",
+        companyId: 102,
+        location: "Cupertino, CA / Hybrid",
+        logo: "/images/about/apple.svg",
+        category: "Code & Programming",
+        experience: "5+ Years",
+        education: "Bachelor Degree",
+        postedDate: "15 Aug, 2026",
+        expirationDate: "15 Sep, 2026",
+        description: "Apple is seeking a Lead iOS Developer to deliver world-class consumer mobile experiences.",
+        responsibilities: [
+            "Architect and develop fluid, highly optimized iOS application features in Swift.",
+            "Mentor junior engineers and maintain rigorous code quality and testing standards."
+        ],
+        requirements: [
+            "5+ years of native iOS development with Swift and SwiftUI.",
+            "Experience publishing and maintaining top-rated App Store applications."
+        ]
+    },
+    {
+        id: 9,
+        title: "Product Marketing Specialist",
+        type: "FULL TIME",
+        typeColor: "bg-[#E8F1FF] text-[#0A65CC]",
+        salary: "$60,000 to $85,000",
+        salaryPeriod: "USD / Yearly",
+        company: "Microsoft",
+        companyId: 103,
+        location: "Seattle, WA / Remote",
+        logo: "/images/about/microsoft.svg",
+        category: "Digital Marketing",
+        experience: "3+ Years",
+        education: "Bachelor Degree",
+        postedDate: "16 Aug, 2026",
+        expirationDate: "16 Sep, 2026",
+        description: "Microsoft's Cloud Marketing group is seeking a Product Marketing Specialist to drive go-to-market strategies.",
+        responsibilities: [
+            "Craft compelling product positioning and messaging for enterprise software.",
+            "Analyze marketing analytics and lead conversion metrics across digital channels."
+        ],
+        requirements: [
+            "3+ years product marketing or digital growth experience in SaaS/tech.",
+            "Exceptional storytelling, presentation, and data analysis skills."
         ]
     }
 ];

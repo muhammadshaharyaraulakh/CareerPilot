@@ -54,7 +54,7 @@ const slideLeftVariants = {
 export default function Welcome({ auth, categories, featuredCompanies, featuredJobs }) {
     return (
         <>
-            <Head title="CareerPilot | Find A Job That Suits Your Interest & Skills" />
+            <Head title="Jobpilot" />
             <div className="min-h-screen w-screen max-w-full overflow-x-hidden bg-[#F8F9FA] text-[#18191C] font-sans flex flex-col antialiased selection:bg-transparent selection:text-[#0A65CC]">
                 {}
                 <TopHeader />

@@ -134,7 +134,7 @@ export default function TopCompanies({ featuredCompanies = [] }) {
                                 {}
                                 <a
                                     href="#"
-                                    className="w-full bg-[#E7F0FA] hover:bg-[#0A65CC] text-[#0A65CC] hover:text-white font-semibold text-sm py-2.5 rounded-md transition-colors duration-200 text-center block"
+                                    className="w-full bg-[#E7F0FA] hover:bg-[#0A65CC] text-[#0A65CC] hover:text-white font-semibold text-sm h-12 flex items-center justify-center rounded-md transition-colors duration-200 text-center"
                                 >
                                     Open Position ({openPositions})
                                 </a>
